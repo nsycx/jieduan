@@ -3,9 +3,17 @@
 
 # Build output directories
 bin/
+test-bin/
 out/
 target/
 build/
+
+# Test dependencies (jar files)
+lib/
+*.jar
+
+# Generated source lists
+sources*.txt
 
 # IDE configuration files
 .idea/
