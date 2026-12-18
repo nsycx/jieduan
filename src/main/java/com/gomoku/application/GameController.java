@@ -90,7 +90,7 @@ public final class GameController {
 
             String raw = reader.readLine("落子(如 H8) / u 悔棋 / r 重开 / q 退出: ");
             if (raw == null) {
-                System.out.println();
+                view.showBlankLine();
                 view.showMessage("[提示] 输入流已关闭，程序即将退出。");
                 return false;
             }

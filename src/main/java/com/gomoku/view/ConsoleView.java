@@ -48,6 +48,11 @@ public final class ConsoleView {
         println(message);
     }
 
+    /** 输出一个空行，用于段落分隔。 */
+    public void showBlankLine() {
+        println();
+    }
+
     public void showError(String message) {
         println("  [错误] " + message);
     }
