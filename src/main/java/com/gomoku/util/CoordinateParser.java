@@ -31,7 +31,7 @@ public final class CoordinateParser {
         Matcher numberPair = NUMBER_PAIR.matcher(s);
         if (numberPair.matches()) {
             int row = Integer.parseInt(numberPair.group(1));
-            int col = Integer.parseInt(numberPair.group(2));
+            int col = Integer.parseInt(numberPair.group(2)) - 1;
             return checked(row, col, boardSize);
         }
 
